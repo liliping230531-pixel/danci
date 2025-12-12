@@ -1,0 +1,7 @@
+{
+  "name": "LingoQuest AI",
+  "description": "由 Gemini 驱动的智能单词大师游戏。支持自适应难度（从零基础到雅思托福），提供实时 AI 发音评分、纠错与全方位学习反馈。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
